@@ -1,11 +1,14 @@
-from flask import Flask, render_template, request
+
+from flask import render_template, request
 from whatsapp_twilio import enviar_pedido_whatsapp
 from twilio.twiml.messaging_response import MessagingResponse
 import unicodedata
 from db_models import db, Produto, Pedido
 from app_factory import create_app
 
+
 app = create_app()
+
 
 cardapio = {
     "1": "Pizza Margherita",
@@ -14,10 +17,13 @@ cardapio = {
     "4": "Pizza Portuguesa"
 }
 
+
 conversas = {}
+
 
 def remover_acentos(texto):
     return ''.join(c for c in unicodedata.normalize('NFD', texto) if unicodedata.category(c) != 'Mn')
+
 
 @app.route("/")
 def index():
@@ -29,6 +35,7 @@ def index():
             ]
         }
     return render_template("index.html", produtos=produtos)
+
 
 @app.route("/pedido", methods=["POST"])
 def pedido():
@@ -51,6 +58,7 @@ def pedido():
         return f"✅ Pedido recebido e enviado para WhatsApp! SID: {sid}"
     except Exception as e:
         return f"✅ Pedido recebido, mas houve erro ao enviar para WhatsApp: {e}"
+
 
 @app.route("/whatsapp", methods=["POST"])
 def whatsapp_reply():
@@ -133,6 +141,7 @@ def whatsapp_reply():
             resp.message("Seu pedido já foi registrado. Deseja ver o cardápio novamente? (sim/não)")
 
     return str(resp)
+
 
 if __name__ == "__main__":
     app.run(debug=True, port=5000)
