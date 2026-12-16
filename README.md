@@ -1,8 +1,16 @@
-# Pizzaria WhatsApp Bot
+# 🍕 Bot de Pedidos para Pizzaria
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-BA163E?style=for-the-badge&logo=twilio&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A52A2A?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+## 📋 Sobre o projeto
 
 Este projeto é uma aplicação web desenvolvida com Flask para automatizar pedidos de pizza via WhatsApp, utilizando a API do Twilio. O sistema permite que clientes façam pedidos, recebam confirmações e interajam com o bot de forma simples e rápida.
 
-## Funcionalidades
+## ✨ Funcionalidades
+
 - Recebimento de pedidos via WhatsApp
 - Resposta automática e conversacional
 - Integração com banco de dados usando SQLAlchemy
@@ -10,7 +18,8 @@ Este projeto é uma aplicação web desenvolvida com Flask para automatizar pedi
 - Modularização do código para facilitar manutenção
 - Proteção de credenciais sensíveis (Twilio)
 
-## Estrutura do Projeto
+## 🗂️ Estrutura do projeto
+
 ```
 app.py                # App principal Flask, rotas e lógica de negócio
 app_factory.py        # Criação da aplicação e inicialização do banco
@@ -25,7 +34,8 @@ Procfile              # Comando de inicialização para deploy
 .gitignore            # Arquivos/pastas ignorados pelo Git
 ```
 
-## Como rodar localmente
+## 🚀 Como executar
+
 1. Instale as dependências:
    ```bash
    pip install -r requirements.txt
@@ -37,16 +47,27 @@ Procfile              # Comando de inicialização para deploy
    ```
 4. Para testes com WhatsApp, use o sandbox do Twilio e configure o webhook.
 
-## Deploy
+## 🌐 Deploy
+
 - O deploy pode ser feito facilmente no Render ou Heroku.
 - O arquivo `Procfile` já está configurado para uso com Gunicorn:
   ```
   web: gunicorn app:app
   ```
 
-## Observações
+## 📌 Observações
+
 - O arquivo `config_twilio.py` está listado no `.gitignore` para proteger suas credenciais.
 - O sandbox do Twilio possui limite de mensagens por dia.
 
-## Licença
+## 📄 Licença
+
 Este projeto está licenciado sob a Licença MIT. Veja o arquivo LICENSE para mais detalhes.
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
