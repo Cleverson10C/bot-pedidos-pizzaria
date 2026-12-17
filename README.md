@@ -1,5 +1,12 @@
 # 🍕 Bot de Pedidos para Pizzaria
 
+<p align="center">
+  <a href="docs/images/pizzaria-whatsapp-cardapio.webp"><img src="docs/images/pizzaria-whatsapp-cardapio.webp" alt="Exemplo de conversa em que o bot apresenta o cardápio da pizzaria" width="47%"></a>
+  <a href="docs/images/pizzaria-whatsapp-confirmacao.webp"><img src="docs/images/pizzaria-whatsapp-confirmacao.webp" alt="Exemplo de confirmação com pizza, forma de pagamento e endereço" width="47%"></a>
+</p>
+
+*Exemplos ilustrativos do cardápio e da confirmação no WhatsApp.*
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-BA163E?style=for-the-badge&logo=twilio&logoColor=white)
