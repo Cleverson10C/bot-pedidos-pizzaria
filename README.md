@@ -36,18 +36,24 @@ O Flask recebe as mensagens do Twilio, mantém a etapa da conversa em memória e
 
 ## 🗂️ Estrutura do projeto
 
-```
-app.py                # App principal Flask, rotas e lógica de negócio
-app_factory.py        # Criação da aplicação e inicialização do banco
-whatsapp_twilio.py    # Integração com Twilio para envio de mensagens
-config_twilio.py      # Credenciais do Twilio (não versionado)
-db_models.py          # Modelos do banco de dados
-index.html            # Página principal
-script.js             # Scripts JS da interface
-style.css             # Estilos da interface
-requirements.txt      # Dependências do projeto
-Procfile              # Comando de inicialização para deploy
-.gitignore            # Arquivos/pastas ignorados pelo Git
+```text
+bot-pedidos-pizzaria/
+├── app.py              # Rotas Flask de cardápio, pedidos e atendimento pelo WhatsApp
+├── app_factory.py      # Cria a aplicação e inicializa o banco
+├── db_models.py        # Modelos de produtos e pedidos
+├── whatsapp_twilio.py  # Envia mensagens pela integração com Twilio
+├── config_twilio.py    # Configuração local do Twilio, fora do Git
+├── templates/          # Páginas renderizadas pelo Flask
+│   └── index.html      # Cardápio e formulário de pedidos
+├── static/             # Arquivos estáticos servidos pela aplicação
+│   ├── script.js       # JavaScript da página de pedidos
+│   └── style.css       # Estilos da página de pedidos
+├── docs/               # Arquivos de apoio à documentação
+│   └── images/         # Ilustrações da conversa mostradas no README
+├── requirements.txt    # Dependências da aplicação
+├── Procfile            # Comando de inicialização com Gunicorn
+├── .gitignore          # Arquivos locais ignorados pelo Git
+└── README.md           # Documentação do projeto
 ```
 
 ## 🚀 Como executar
