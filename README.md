@@ -14,7 +14,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto é uma aplicação web desenvolvida com Flask para automatizar pedidos de pizza via WhatsApp, utilizando a API do Twilio. O sistema permite que clientes façam pedidos, recebam confirmações e interajam com o bot de forma simples e rápida.
+O **Bot de Pedidos para Pizzaria** demonstra um atendimento pelo WhatsApp que conduz o cliente da consulta ao cardápio até a confirmação do pedido.
+
+### Como funciona na prática
+
+1. O bot apresenta os sabores e espera que o cliente escolha pelo número. Depois pede a forma de pagamento e o endereço de entrega.
+2. A conversa termina com um resumo que reúne pizza, forma de pagamento e endereço. Há também uma rota separada que recebe pedidos do formulário web, salva os itens e tenta enviar uma notificação pelo WhatsApp.
+
+### Como o projeto é construído
+
+O Flask recebe as mensagens do Twilio, mantém a etapa da conversa em memória e usa SQLAlchemy para os pedidos recebidos pelo formulário.
 
 ## ✨ Funcionalidades
 
